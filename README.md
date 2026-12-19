@@ -27,7 +27,8 @@ After the Scripting App connects to the initialized workspace, it synchronizes c
 SKILL.md                         Main routing, API lookup, validation, and safety rules
 references/                      Focused guides for project lifecycle, UI, native APIs,
                                  Widgets/App Intents, Live Activities, notifications/Intents,
-                                 Safari scripts, desktop CLI, and validation/security
+                                 Safari scripts, desktop CLI, publishing/discovery, and
+                                 validation/security
 templates/                       Document-verified starters for `script.json`, main/resident UI,
                                  Widget/App Intents, Home Screen UI, Keyboard, notifications,
                                  Control Widgets, Live Activities, Intents, Spotlight,

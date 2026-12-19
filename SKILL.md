@@ -17,6 +17,7 @@ Use this skill for a Scripting project or any of these files/capabilities:
 - Desktop-editor live sync/debugging with `scripting-cli`.
 - Scripting-provided iOS APIs such as Notification, Calendar, Location, Photos, Storage, Speech, and Device.
 - Advanced entry points: Home Screen default UI, control widgets, custom keyboard, Spotlight, Translation UI, Assistant Tools, and Alarm Live Activities.
+- Publishing, sharing, registering, or discovering scripts: official `ScriptingApp/scripts` contributions, third-party GitHub publishing, and the public registry index.
 
 Do not use it as a substitute for creating a standalone Apple Shortcut, ordinary Node/Python automation, or a generic web app.
 
@@ -60,6 +61,8 @@ Read only the necessary topic reference below. If a local reference conflicts wi
 - For standalone `scripting-ts run` execution, make sure finite paths call `Script.exit()`; otherwise the process may wait indefinitely.
 - TSX modifier order affects layout and appearance. When debugging UI, inspect the order of `frame`, `padding`, `background`, `clipShape`, `buttonStyle`, `contentMargins`, and `widgetBackground` as well as their values.
 - Avoid unbounded vertical layouts inside `Grid` / `ScrollView`; validate image-heavy layouts on an actual render.
+- Keep the project's `script.json` and entry-file naming (`index.tsx` plus any declared capability files) intact when preparing a project for publication.
+- Before publishing, sharing, distributing, or registering a script—or editing distribution files such as `distribution.json` or `scripting-repo.json`—read `references/publishing-and-discovery.md` and follow its official repository, third-party self-publish, and registry contracts. Do not rely on model memory for slugs, index URLs, fields, or trust levels, and do not claim to merge PRs or trigger release workflows yourself.
 
 ## Lifecycle decision
 
@@ -85,6 +88,7 @@ Read `references/project-and-lifecycle.md` before choosing or changing this beha
 | Desktop editor ↔ Scripting App sync/debugging | `references/desktop-cli.md` |
 | Native iOS API | `references/native-apis.md` plus official API page |
 | Safari browser script / userscript | `references/safari-browser-scripts.md` |
+| Publish, share, distribute, register, or discover a script | `references/publishing-and-discovery.md` |
 | Keyboard, Home Screen UI, Spotlight, Translation UI, Assistant Tool, Alarm Live Activity | `references/additional-entry-points.md` plus exact bundled docs/API declaration |
 
 ## Validation requirements
